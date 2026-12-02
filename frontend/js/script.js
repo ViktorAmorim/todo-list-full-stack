@@ -112,7 +112,7 @@ const createRow = (task) => {
   editForm.appendChild(editInput);
 
   editForm.addEventListener("submit", (event) => {
-    method.preventDefault();
+    event.preventDefault();
 
     updateTask({ id, title: editInput.value, status });
   });
